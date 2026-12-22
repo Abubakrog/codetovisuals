@@ -1,0 +1,1 @@
+You can read recursive code. Can you see it? Code to Visual runs your program one line at a time and draws every node, pointer and call as it happens, in Python, JavaScript, TypeScript, Java, C++ and C. And when it crashes, you can ask it why.
